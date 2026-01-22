@@ -100,7 +100,7 @@ change_hostname() {
     hostname "${host_name}"
 }
 
-get_aurora_desktop() {
+get_desktop() {
     echo "Setting the desktop background to aurora"
     # we set system-wide defaults in post-install
     wget -q https://storage.googleapis.com/cloud-bucket/company-picture.png -O /usr/share/backgrounds/company_picture.png
@@ -117,6 +117,7 @@ main() {
     # order matters
     mk_users
     change_hostname
+    get_desktop
     echo "linux-deploy process completed"
 }
 
