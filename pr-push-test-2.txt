@@ -1,0 +1,2 @@
+Second test: added to check that Claude Code can push a branch and open a PR.
+Safe to delete.
